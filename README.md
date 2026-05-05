@@ -27,7 +27,7 @@ With the rapid advancement of generative AI (e.g., Midjourney, DALL-E, Stable Di
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/FDCS-Net.git
+   git clone https://github.com/Rishijain411/FDCS-Net.git
    cd FDCS-Net
    ```
 
