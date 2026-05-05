@@ -1,6 +1,5 @@
 # FDCS-Net V4: AI vs Real Image Classifier
 
-![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.15%2B-orange)
 
@@ -111,8 +110,6 @@ python src/predict.py --model models/fdcsnet_v4_final.keras --dir path/to/images
 
 ## 👤 Author
 **Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your Profile](https://linkedin.com/in/yourprofile)
+- GitHub: [@Rishijain411](https://github.com/Rishijain411)
+- LinkedIn: [RISHI JAIN](https://www.linkedin.com/in/rishi-jain-799441266)
 
-## 📝 License
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
