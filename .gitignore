@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data & Caching
+data/
+cache_train/
+cache_val/
+*.zip
+*.tar.gz
+*.tar
+
+# Models & Weights
+models/
+*.h5
+*.hdf5
+*.keras
+*.weights.h5
+
+# Environments
+.env
+.venv
+env/
+venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+
+# OS generated files
+.DS_Store
+Thumbs.db
